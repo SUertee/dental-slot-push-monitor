@@ -1,0 +1,23 @@
+{
+  "name": "dental-slot-push-monitor",
+  "version": "1.0.0",
+  "description": "Monitor dental registration slots and push alerts via Bark",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy:env": "bash scripts/deploy-env-to-server.sh"
+  },
+  "keywords": [
+    "monitor",
+    "dental",
+    "push",
+    "bark"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.8.4",
+    "dotenv": "^16.4.7"
+  }
+}

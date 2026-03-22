@@ -1,0 +1,8 @@
+# 本地依赖目录。
+node_modules/
+
+# 本地运行密钥配置。
+.env
+
+# macOS Finder 元数据。
+.DS_Store

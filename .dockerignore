@@ -1,0 +1,11 @@
+# 忽略本地依赖与日志，减小构建上下文体积。
+node_modules
+npm-debug.log
+
+# 版本控制元数据不需要进入镜像。
+.git
+.gitignore
+
+# 本地系统文件与敏感配置不应进入镜像层。
+.DS_Store
+.env

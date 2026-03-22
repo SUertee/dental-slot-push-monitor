@@ -1,0 +1,11 @@
+services:
+  dental-monitor:
+    # 从当前项目目录构建镜像。
+    build: .
+    # 固定容器名，便于查看日志和重启。
+    container_name: dental-monitor
+    # 宿主机重启或进程崩溃后自动拉起。
+    restart: unless-stopped
+    # 从项目 .env 加载运行配置与密钥。
+    env_file:
+      - .env
